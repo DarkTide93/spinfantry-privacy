@@ -1,7 +1,10 @@
-# Spinfantry · privacy
+# Spinfantry: privacy
 
-The privacy policy of **Spinfantry** (Max & Jax Studios), served by GitHub Pages:
+The privacy policy and the account deletion page of **Spinfantry** (Max & Jax Studios), served by GitHub Pages:
 
 - Privacy policy: https://darktide93.github.io/spinfantry-privacy/
+- Delete your account: https://darktide93.github.io/spinfantry-privacy/delete.html
 
-Update `index.html` (and its date) whenever the game collects or sends something new. Examples: Firebase Analytics, cloud save and sign-in accounts (these also need an account-deletion page), or new ad partners.
+Update both, and their dates, whenever the game collects or sends something new.
+
+The font in `fonts/` (Passion One) is under the SIL Open Font License; its licence is beside it.

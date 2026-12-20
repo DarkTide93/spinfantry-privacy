@@ -1,31 +1,66 @@
-/* Spinfantry's privacy page: a light card on a night-blue field, gold accents. System fonts only: the page loads
-   nothing from any other site. */
+/* Spinfantry's privacy pages: the game's war table, with a sheet of parchment under its plank. The wood, the ink outline,
+   the orange ribbon and the lettering (Passion One, in fonts/) are the game's own. Nothing here loads from another site. */
+@font-face { font-family: 'Passion One'; src: url('fonts/PassionOne-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
 :root {
-  --field: #151a2b; --card: #f7f3ea; --ink: #1d2233; --ink-soft: #454c63; --ink-faint: #6b7189;
-  --gold: #b9832a; --blue: #2b5fae; --rule: rgba(29, 34, 51, 0.18);
-  --text: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --ink: #372423; --wood: #ab6d4b; --wood-lit: #b5764f; --wood-dark: #9b6146; --trim: #9a6440; --trim-lit: #c98f5e;
+  --sheet: #fff3dc; --sheet-lip: #e6c593; --plum: #643835; --plum-lip: #4b2927; --cream: #fff2d6;
+  --orange: #ffbb56; --orange-lip: #df7f45; --gold: #ffd24a; --soft: #6e4c40; --link: #176468;
+  --title: 'Passion One', 'Arial Rounded MT Bold', 'Trebuchet MS', sans-serif;
+  --text: 'Trebuchet MS', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --outline: 0.05em 0 var(--ink), -0.05em 0 var(--ink), 0 0.05em var(--ink), 0 -0.05em var(--ink), 0.037em 0.037em var(--ink),
+    -0.037em 0.037em var(--ink), 0.037em -0.037em var(--ink), -0.037em -0.037em var(--ink), 0 0.11em var(--ink),
+    0.037em 0.1em var(--ink), -0.037em 0.1em var(--ink);
 }
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--field); color: var(--ink); font: 400 17px/1.6 var(--text); }
-main { max-width: 46rem; margin: 2rem auto; padding: 2.2rem 2.4rem 2rem; background: var(--card); border-radius: 10px;
-  border-top: 6px solid var(--gold); box-shadow: 0 0.8rem 2.6rem rgba(0, 0, 0, 0.5); }
-h1 { margin: 0 0 0.2rem; font-size: 2.2rem; line-height: 1.15; letter-spacing: -0.01em; }
-.game { margin: 0 0 0.15rem; font-weight: 700; color: var(--gold); letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.95rem; }
-.date { margin: 0 0 1.4rem; font-size: 0.9rem; color: var(--ink-faint); }
-h2 { margin: 1.9rem 0 0.5rem; font-size: 1.3rem; line-height: 1.3; }
-h3 { margin: 1.2rem 0 0.3rem; font-size: 1.08rem; color: var(--ink-soft); }
-p, ul { margin: 0 0 0.8rem; }
-ul { padding-left: 1.3rem; }
-li { margin: 0.25rem 0; }
-li::marker { color: var(--gold); }
-a { color: var(--blue); text-underline-offset: 0.15em; }
-.short { margin: 0 0 1.2rem; padding: 0.9rem 1.1rem; border: 1px solid var(--rule); border-left: 4px solid var(--gold);
-  border-radius: 6px; background: rgba(255, 255, 255, 0.6); }
-.short p:last-child { margin: 0; }
-footer { margin-top: 2.2rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: 0.9rem; color: var(--ink-faint); }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; color: var(--ink); font: 400 17px/1.6 var(--text);
+  background: var(--wood) repeating-linear-gradient(90deg, var(--wood-dark) 0 26px, var(--wood) 26px 77px, var(--wood-dark) 77px 103px, var(--wood-lit) 103px 154px); }
+
+/* the plank along the top, with the wheel and the game's name */
+header { display: flex; align-items: center; justify-content: center; gap: 0.9rem; padding: 0.9rem 1rem 1.6rem; border-bottom: 4px solid var(--ink);
+  box-shadow: inset 0 -9px 0 var(--trim), inset 0 -11px 0 var(--trim-lit), 0 7px 0 rgba(55, 36, 35, 0.28); }
+header img { display: block; width: 4.2rem; height: 4.2rem; }
+header p { margin: 0; font: 400 3.1rem/1 var(--title); color: #fff; text-shadow: var(--outline); }
+
+/* the sheet, its title on a ribbon over its edge */
+main { position: relative; isolation: isolate; max-width: 47rem; margin: 4.4rem auto 3rem; padding: 0 2.6rem 1.9rem; background: var(--sheet);
+  border: 4px solid var(--ink); border-radius: 18px; box-shadow: inset 0 -8px 0 var(--sheet-lip), 0 8px 0 rgba(55, 36, 35, 0.35); }
+h1 { position: relative; width: fit-content; margin: -2.1rem auto 1rem; padding: 0.4em 0.9em 0.52em; font: 400 2.2rem/1 var(--title); color: #fff; text-align: center;
+  text-shadow: var(--outline); background: var(--orange); border: 4px solid var(--ink); border-radius: 12px; box-shadow: inset 0 -6px 0 var(--orange-lip); }
+h1::before, h1::after { content: ''; position: absolute; z-index: -1; top: 20%; width: 2.6rem; height: 60%; background: var(--orange);
+  border: 4px solid var(--ink); border-radius: 999px; box-shadow: inset 0 -5px 0 var(--orange-lip); }
+h1::before { left: -1.35rem; }
+h1::after { right: -1.35rem; }
+.date { margin: 0 0 1.4rem; font-size: 0.95rem; text-align: center; color: var(--soft); }
+h2 { margin: 2rem 0 0.45rem; font: 400 1.6rem/1.15 var(--title); }
+h3 { margin: 1.2rem 0 0.3rem; font: 400 1.28rem/1.2 var(--title); color: var(--soft); }
+p, ul, ol { margin: 0 0 0.85rem; }
+
+/* what it comes to, on the board's plum */
+.short { margin: 0 0 1.6rem; padding: 1.1rem 1.3rem 1.45rem; color: var(--cream); background: var(--plum); border: 4px solid var(--ink); border-radius: 14px;
+  box-shadow: inset 0 -7px 0 var(--plum-lip); }
+.short p { margin: 0; }
+.short b { color: var(--gold); }
+
+/* gold studs for a list, the game's numbers for steps */
+ul { padding-left: 1.5rem; list-style: none; }
+li { position: relative; margin: 0.35rem 0; }
+ul > li::before { content: ''; position: absolute; left: -1.4rem; top: 0.5em; width: 0.66em; height: 0.66em; background: var(--gold); border: 2px solid var(--ink); border-radius: 50%; }
+ol { padding-left: 1.7rem; }
+ol > li { padding-left: 0.3rem; }
+ol > li::marker { font: 400 1.25rem var(--title); }
+a { color: var(--link); text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 3px; }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.4rem 1.6rem; margin-top: 2.2rem; padding-top: 1rem; border-top: 3px solid var(--sheet-lip); }
+
 @media (max-width: 600px) {
   body { font-size: 16px; }
-  main { margin: 0; padding: 1.4rem 16px 1.6rem; border-radius: 0; min-height: 100vh; }
-  h1 { font-size: 1.8rem; }
+  header { gap: 0.6rem; padding: 0.7rem 0.8rem 1.35rem; }
+  header img { width: 3.2rem; height: 3.2rem; }
+  header p { font-size: 2.4rem; }
+  main { margin: 3.4rem 8px 1.4rem; padding: 0 1rem 1.5rem; border-radius: 14px; }
+  h1 { font-size: 1.75rem; }
+  h2 { font-size: 1.45rem; }
+  .short { margin-left: -0.35rem; margin-right: -0.35rem; padding: 0.95rem 1rem 1.3rem; }
 }

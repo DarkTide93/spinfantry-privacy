@@ -3,23 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#151a2b">
-<title>Privacy Policy · Spinfantry</title>
-<meta name="description" content="How Spinfantry handles your information: your progress on your device, Google Play Games, and ads.">
+<meta name="theme-color" content="#ab6d4b">
+<title>Spinfantry: Privacy Policy</title>
+<meta name="description" content="How Spinfantry handles your information: your progress and its cloud save, Google Play Games, how the game is played, and ads.">
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header><img src="wheel.svg" alt="" width="67" height="67"><p>Spinfantry</p></header>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="game">Spinfantry</p>
-  <p class="date">Last updated: 8 December 2026</p>
+  <p class="date">Last updated: 20 December 2026</p>
 
   <div class="short">
-    <p><b>The short version.</b> Your progress is saved on your device. The game is free and shows ads through Google AdMob: now and
-    then one between runs, and others only when you choose to watch one for a reward. The starter pack, bought through Google Play,
-    removes the ads between runs; Google Play takes the payment and we never see it. If you're signed in to Google Play Games, your
-    achievements and leaderboard scores go to your Play Games profile. We don't use analytics, we never ask for your location,
-    contacts, photos or microphone, and we never sell your information.</p>
+    <p><b>The short version.</b> Your progress is saved on your device. If you're signed in to Google Play Games, a copy of it is kept
+    online too, so you can play on any device, and your achievements, scores and game stats go to your Play Games profile. The game is
+    free and shows ads through Google AdMob: now and then one between runs, and others only when you choose to watch one for a reward.
+    The starter pack, bought through Google Play, removes the ads between runs; Google Play takes the payment and we never see it. We
+    use Google Analytics to see how the game is played, never to pick ads for you. You can delete your online save and the account
+    behind it at any time, in the game or by writing to us. We never ask for your location, contacts, photos or microphone, and we
+    never sell your information.</p>
   </div>
 
   <h2>1. Who we are</h2>
@@ -33,14 +36,30 @@
     <li>Payment details: purchases go through Google Play, which takes the payment; we never see your card or any other payment
     details</li>
   </ul>
-  <p>We don't sell or rent your information to anyone, and the Game contains no analytics or tracking tools of its own.</p>
+  <p>We don't sell or rent your information to anyone.</p>
 
   <h2>3. Your game on your device</h2>
   <p>The Game keeps these on your device: your progress and settings, your language, how long you've played and when ads were last
-  shown (so ads stay spaced out), whether you own the starter pack (for playing offline), and when the Game last offered you an update.
-  They stay on your device and are not sent to us. Uninstalling the Game, or clearing its data in Android's settings, removes them.</p>
+  shown (so ads stay spaced out), whether you own the starter pack (for playing offline), when the Game last offered you an update,
+  and a random code the Game makes for the device, so your cloud save can tell your devices apart. Uninstalling the Game, or clearing
+  its data in Android's settings, removes them.</p>
 
-  <h2>4. Ads: Google AdMob</h2>
+  <h2>4. Your cloud save: Google Firebase</h2>
+  <p>If you're signed in to Google Play Games on your device, the Game signs you in to its cloud save by itself, with Google Firebase
+  Authentication. Your progress is safe there, and you can carry on from any of your devices. We keep, in Google Firebase:</p>
+  <ul>
+    <li><b>Your account for the Game</b>: a user ID made for it, your Play Games player ID and gamer name, and when you signed in. Firebase
+    also sees the IP address you sign in from, to keep others out. We never get your password.</li>
+    <li><b>One copy of your progress</b>: your gold, skills, battles, challenges and lifetime counts, when it was saved, and which of your
+    devices saved it (its random code, and whether it's a phone, a tablet or a computer).</li>
+  </ul>
+  <p>We use them only to save your game and bring it back: never for advertising, never shared, never sold. Only you can read or change
+  your copy: the database refuses every other player. Google keeps it for us on its servers, which may be in another country than yours,
+  such as the United States. It stays until you delete it: in the Game, Settings → Account → Delete, or see
+  <a href="delete.html">Delete your account</a>. Don't want one? Stay signed out of Play Games, or delete it; the Game works without
+  it.</p>
+
+  <h2>5. Ads: Google AdMob</h2>
   <p>The Game is free and paid for by ads. Now and then an ad shows between runs: never in your first 15 minutes of play, at most one
   every 5 minutes of play, and not soon after you've watched one for a reward. Other ads appear only when you choose to watch one for
   a reward: doubling a run's rewards, a second chance when a run is lost, or new upgrade cards. When you're offline, there are no
@@ -50,12 +69,12 @@
   prevent fraud, and, with your consent where the law requires it, to personalise them.</p>
   <ul>
     <li>In the European Economic Area, the UK and Switzerland, Google's consent message asks for your choices before ads are
-    personalised. You can change them at any time in the Game: Settings → Privacy choices for ads.</li>
+    personalised. You can change them at any time in the Game: Settings → Privacy.</li>
     <li>Ads in the Game are limited to content suitable for teens.</li>
     <li>You can reset your advertising ID, or delete it, in your device's settings.</li>
   </ul>
-  <p>Read more: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> ·
-  <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></p>
+  <p>Read more in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and in
+  <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
 
   <h3>The starter pack</h3>
   <p>You can buy the starter pack once, through Google Play. It removes the ads that show between runs for good; the ads you choose to
@@ -63,26 +82,43 @@
   Google Play whether your Google account owns the starter pack, so it comes back by itself on a new device or after a reinstall.
   Google Play keeps its own record of your purchase, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-  <h2>5. Google Play Games Services</h2>
+  <h2>6. Google Play Games Services</h2>
   <p>On Android, the Game uses Google Play Games Services. If you're signed in to Play Games on your device, the Game signs in to it by
   itself and sends Play Games:</p>
   <ul>
     <li><b>Achievements</b>: each one you earn, and your progress toward those that count up.</li>
-    <li><b>Leaderboard scores</b>: other players see them with your Play Games gamer name, as your Play Games settings allow.</li>
+    <li><b>Leaderboard scores</b>: other players see them with your Play Games gamer name, as your Play Games settings allow. The Game
+    asks Play Games for your own place in them.</li>
+    <li><b>Game stats</b>: how your runs went (waves beaten, orcs defeated, spins and the like) and how far you are in the campaign,
+    for your Play Games profile.</li>
   </ul>
   <p>These go to Google, not to us. Your Play Games profile, what it shows and who can see it, is Google's and is handled under the
   <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; you can change its visibility, or delete it, in the Play Games
   app or your Google account.</p>
 
-  <h2>6. Settings we can change from afar: Google Firebase Remote Config</h2>
+  <h2>7. How the Game is played: Google Analytics</h2>
+  <p>We use Google Analytics for Firebase to learn how the Game is played, so we can make it better and know whether our own ads bring
+  players who enjoy it. The Game tells it, for example, which wave you reached and where a run ended, which screens you open, which
+  upgrade cards you pick, what you spend gold on, which ads you choose to watch, how long loading takes and how smoothly the Game runs.
+  Google Analytics adds a random ID for this install, your device's advertising ID (unless you've deleted it), its model, Android version
+  and language, your approximate location, worked out from your IP address, and which ad or link brought you to the Game.</p>
+  <ul>
+    <li>We never send it your name, your gamer name, your account or anything you could be recognised by.</li>
+    <li>It isn't used to choose ads for you: we've switched that off for everyone.</li>
+    <li>In the European Economic Area, the UK and Switzerland it starts only after you've agreed in Google's consent message. If you don't,
+    nothing is sent; if you change your mind later (Settings → Privacy), it stops.</li>
+    <li>Google keeps this information for at most 14 months after you last play.</li>
+  </ul>
+
+  <h2>8. Settings we can change from afar: Google Firebase Remote Config</h2>
   <p>The Game reads a few settings from Google Firebase Remote Config, so we can adjust them without an update. To fetch them,
   Firebase creates a random installation ID for the Game and sends it to Google with your device's language setting. We use it
   for nothing else.</p>
 
-  <h2>7. Permissions</h2>
+  <h2>9. Permissions</h2>
   <ul>
-    <li><b>Internet and network state</b>: for ads, Play Games and settings.</li>
-    <li><b>Advertising ID</b>: used by Google AdMob, as described above.</li>
+    <li><b>Internet and network state</b>: for ads, Play Games, your cloud save, Analytics and settings.</li>
+    <li><b>Advertising ID and Android's ad services</b>: used by Google AdMob and Google Analytics, as described above.</li>
     <li><b>Vibration</b>: for the Game's taps and hits.</li>
     <li><b>Notifications</b> (if you allow them): reminders the Game can schedule on your device. They are made on your device and
     nothing is sent to us. You can turn them off in Android's settings.</li>
@@ -90,44 +126,49 @@
   </ul>
   <p>The Game asks for nothing else: no location, contacts, camera, microphone or storage.</p>
 
-  <h2>8. Children</h2>
+  <h2>10. Children</h2>
   <p>The Game is not directed at children under 13. We don't knowingly collect personal information from children under 13. If you
   believe a child has given us personal information, contact us and we'll delete it.</p>
 
-  <h2>9. Security</h2>
-  <p>Everything the Game sends travels encrypted (HTTPS). We run no servers of our own that hold your information, and we keep no
-  copies of it.</p>
+  <h2>11. Security</h2>
+  <p>Everything the Game sends travels encrypted (HTTPS). We run no servers of our own: your cloud save is kept in Google Firebase, and its
+  rules let only you, signed in, read it, change it or delete it.</p>
 
-  <h2>10. Deleting your data</h2>
+  <h2>12. Deleting your data, and your rights</h2>
   <ul>
+    <li><b>Your cloud save and account</b>: in the Game, Settings → Account → Delete, or <a href="delete.html">without the Game</a>. Both
+    are gone for good; we keep no other copies.</li>
     <li><b>On your device</b>: uninstall the Game, or clear its data in Android's settings.</li>
     <li><b>Play Games</b>: your Play Games profile and what it holds are Google's; manage or delete them in the Play Games app or your
     Google account.</li>
-    <li><b>Ads</b>: what AdMob collects is held by Google. Reset or delete your advertising ID in your device's settings, and see
-    Google's policy above.</li>
+    <li><b>Ads and Analytics</b>: reset or delete your advertising ID in your device's settings. Uninstalling the Game, or taking your consent
+    back, ends the random ID Analytics knew it by. See Google's policy above.</li>
   </ul>
-  <p>The Game has no accounts of its own, so there is no account for us to delete. Questions? Write to us (section 13).</p>
+  <p>Depending on where you live, you may have the right to ask what we hold about you, to get a copy, to have it corrected or deleted,
+  or to object to its use, and to complain to your data protection authority. Write to us (section 15) and we'll answer within 30 days.</p>
 
-  <h2>11. The services we use</h2>
+  <h2>13. The services we use</h2>
   <ul>
+    <li><b>Google Firebase Authentication and Cloud Firestore</b>: your account and cloud save</li>
+    <li><b>Google Play Games Services</b>: sign-in, achievements, leaderboards and game stats</li>
+    <li><b>Google Analytics for Firebase</b>: how the Game is played</li>
     <li><b>Google AdMob</b>, with Google's consent tools: ads</li>
-    <li><b>Google Play Games Services</b>: achievements and leaderboards</li>
     <li><b>Google Play Billing</b>: buying the starter pack</li>
     <li><b>Google Firebase Remote Config</b>: settings we can change without an update</li>
     <li><b>Google Play In-App Updates</b>: telling you when a new version is ready</li>
     <li><b>Google Play In-App Review</b>: now and then, Google Play's own card asking you to rate the Game; what you give goes to
     Google Play, and the Game isn't told</li>
   </ul>
-  <p>That's all: no analytics, and no other advertising or tracking tools.</p>
+  <p>That's all: no other advertising, analytics or tracking tools.</p>
 
-  <h2>12. Changes to this policy</h2>
+  <h2>14. Changes to this policy</h2>
   <p>When this policy changes, the date at the top changes with it. Important changes will also be noted in the Game's update notes on
   Google Play.</p>
 
-  <h2>13. Contact us</h2>
-  <p>Max &amp; Jax Studios · <a href="mailto:max.jax.studios@gmail.com">max.jax.studios@gmail.com</a></p>
+  <h2>15. Contact us</h2>
+  <p>Max &amp; Jax Studios, <a href="mailto:max.jax.studios@gmail.com">max.jax.studios@gmail.com</a></p>
 
-  <footer>Spinfantry · Max &amp; Jax Studios</footer>
+  <footer><span>Made by <a href="https://darktide93.github.io/">Max &amp; Jax Studios</a></span><a href="delete.html">Delete your account</a></footer>
 </main>
 </body>
 </html>
